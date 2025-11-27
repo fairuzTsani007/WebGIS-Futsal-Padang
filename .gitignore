@@ -47,8 +47,11 @@ database-update.sql
 !database/README.md
 
 # Uploads (user-generated content)
-public/uploads/
-uploads/
+# public/uploads/  # COMMENTED OUT - we need to include production photos
+# uploads/
+
+# Keep .gitkeep for empty uploads folder
+!public/uploads/.gitkeep
 
 # Database config (contains credentials)
 config/database.js
